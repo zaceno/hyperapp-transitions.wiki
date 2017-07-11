@@ -81,8 +81,5 @@ Options:
 - `time`: the duration of the transition
 
 Example:
-
-<p data-height="265" data-theme-id="light" data-slug-hash="zzmbye" data-default-tab="js,result" data-user="zaceno" data-embed-version="2" data-pen-title="HyperApp Transitions Examples - change" class="codepen">See the Pen <a href="https://codepen.io/zaceno/pen/zzmbye/">HyperApp Transitions Examples - change</a> by Zacharias Enochsson (<a href="https://codepen.io/zaceno">@zaceno</a>) on <a href="https://codepen.io">CodePen</a>.
-</p>
-
-<script src="https://production-assets.codepen.io/assets/embed/ei.js"></script>
+<iframe height='265' scrolling='no' title='HyperApp Transitions Examples - change' src='//codepen.io/zaceno/embed/zzmbye/?height=265&theme-id=light&default-tab=js,result&embed-version=2' frameborder='no' allowtransparency='true' allowfullscreen='true' style='width: 100%;'>See the Pen <a href='https://codepen.io/zaceno/pen/zzmbye/'>HyperApp Transitions Examples - change</a> by Zacharias Enochsson (<a href='https://codepen.io/zaceno'>@zaceno</a>) on <a href='https://codepen.io'>CodePen</a>.
+</iframe>
